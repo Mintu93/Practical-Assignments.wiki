@@ -154,3 +154,23 @@ secount terminal se trubalsyt kiya
 
 <img width="977" height="607" alt="image" src="https://github.com/user-attachments/assets/68002899-4a63-46cd-81f3-ea85f52dff43" />
 
+
+<img width="822" height="264" alt="image" src="https://github.com/user-attachments/assets/b1156a4c-3e8d-4f3f-9dba-b742383b6a86" />
+
+
+<img width="818" height="615" alt="image" src="https://github.com/user-attachments/assets/967452ad-5cdb-4f25-a39b-2657afcd1f78" />
+
+
+# not 19c
+
+<img width="820" height="165" alt="image" src="https://github.com/user-attachments/assets/de657cca-e2bd-479b-8f43-c6033115aea8" />
+
+# set and try but not show kyu ki spfile me change kiya hai down karke open karna hoga fir se 
+
+<img width="839" height="232" alt="image" src="https://github.com/user-attachments/assets/cefc3a54-b543-4093-bd73-fe426302319d" />
+
+
+
+# now is show 
+
+<img width="846" height="463" alt="image" src="https://github.com/user-attachments/assets/4fd743ab-d100-4f0b-a835-671b780f8f53" />
